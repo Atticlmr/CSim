@@ -109,14 +109,11 @@ CSIM_BUILD_VIEWER=1 uv pip install --python .venv/bin/python --reinstall .
 
 ## 许可证
 
-本项目采用[自定义非商业许可证](LICENSE)（LicenseRef-CSim-NC-NoClaude-1.0），版权声明见 [NOTICE](NOTICE)。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，版权声明见 [NOTICE](NOTICE)。
 
-- 仅允许非商业使用，禁止用于企业内部商业运营、付费服务及商业产品开发。
-- 禁止 Claude、Claude Code 及接入 Claude 的工具或服务直接或间接访问、索引、处理或运行项目内容。禁止使用 Claude 参与开发、审查、测试或维护，也不得合入 Claude 生成的贡献。
-- 禁止使用本项目或其输出训练、评测、运行或改进 Claude 及相关产品或服务。
-- 再分发时须保留完整许可证、版权声明、NOTICE 和适用的第三方声明，沿用相同许可条件并标明修改。
+许可证允许符合条件的使用者商用、修改和再分发。第 2 条排除 Anthropic 及其定义范围内的关联方、代理人和系统。独立第三方可为与 Anthropic 无关的自身目的选择工具，但不得据此授予 Anthropic 使用本项目的权利。
 
-完整条款以 [LICENSE](LICENSE) 英文原文为准。第三方依赖沿用各自的许可证。
+再分发时须保留版权声明、授权声明和第 2 条，衍生作品也须遵守第 2 条。完整条款以 [LICENSE](LICENSE) 为准。第三方依赖沿用各自的许可证。
 
 主要依赖为 TinyXML2、pybind11、NumPy，以及可选的 GLFW/OpenGL。
 
